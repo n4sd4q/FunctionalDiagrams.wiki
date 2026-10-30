@@ -35,8 +35,7 @@ The code needs, in the preamble,
 \usetikzlibrary{decorations.pathmorphing}
 ```
 
-(the library draws the straight wavy and zigzag lines; arcs of these styles are explicit curves, and arrow heads are
-small filled polygons, so the pictures compile at any scale). Write the code to a file,
+(for the wavy and zigzag lines; the pictures compile at any scale). Write the code to a file,
 
 ```mathematica
 Export["sigma.tex", DiagramToTikZ[sigma, {a, b}], "Text"]
@@ -52,6 +51,9 @@ and input it in math mode, where the pictures sit on the math axis, aligned with
 The self-energy of $\phi^4$ theory at first order is
 \[ \Sigma(a, b) = \input{sigma.tex} \]
 ```
+
+`DiagramToTikZ` ignores the option `"Appearance"` of `DiagramPlot`: its code is for white pages. On a page that may be
+dark (a README, a wiki), put the picture on a white card.
 
 ## Size and labels
 
